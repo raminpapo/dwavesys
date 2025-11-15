@@ -1,0 +1,69 @@
+{
+  "repo_name": "dwavesys",
+  "repo_source": "http://local_proxy@127.0.0.1:50059/git/raminpapo/dwavesys",
+  "repo_fingerprint": "c9d90a7121207c7c2f0356b227c0114af93907d6",
+  "commit_sha": "c9d90a7121207c7c2f0356b227c0114af93907d6",
+  "commit_author": "raminpapo",
+  "commit_email": "8109488+raminpapo@users.noreply.github.com",
+  "commit_date": "2025-01-05 01:28:46 -0500",
+  "generation_timestamp": "2025-11-15T20:28:00Z",
+  "generator_version": "1.0.0",
+  "generator_name": "World's Best Repo Book Generator",
+  "files_scanned": 1,
+  "folders_scanned": 1,
+  "docs_created": 9,
+  "bytes_written": 174504,
+  "keywords_extracted": 47,
+  "file_map": [
+    {
+      "path": "./README.md",
+      "type": "text",
+      "language": "markdown",
+      "size_bytes": 10,
+      "lines": 1,
+      "readable": true,
+      "documented": true,
+      "docs_file": "./docs/README_docs.md",
+      "keywords_file": "./docs/README_kw.md"
+    }
+  ],
+  "folder_map": [
+    {
+      "path": "/",
+      "name": "root",
+      "files": 1,
+      "subdirs": 0,
+      "index_file": "./docs/index.md",
+      "doc_file": "./docs/doc.md",
+      "sub_file": "./docs/sub.md"
+    }
+  ],
+  "checksums": {
+    "manifest.json": "e0a4cf504b50e068ef39ba504a34959d114c4748d13faf1fe92e3271d491f72e",
+    "README_docs.md": "941e9432ca2594b4472fbf59b7690fc1f3e6a2d30da14f32bfe8cb74daf17bf4",
+    "README_kw.md": "5f1dc28a8fd25e54b33c3dbef75b0f132d840c9d3373e351429fb9be641f73a9",
+    "doc.md": "f807cf2b0ea8e406e631e452001609657cab472493f962c0f16ebfe2cddce552",
+    "sub.md": "3af8ca5de7ce50db6a26e6e4d1242e28011d4c3fe230d8c9c2ae7c5e037ab2bd",
+    "index.md": "bf83bd6610730d6101ad05e15f4fa653e9dfeab169ce81e002893eed9880d168",
+    "keywords.md": "b9d55c86f80a6d7fafe774179425f0db0927d6b057b0b82c1b18a7fecd5c05c9",
+    "comprehensive_book.md": "dc4304dd43c284e59841547ccfbd1687e101ae1660ecfa5ae2160ee03b9f0ec0",
+    "verification_report.md": "a21646ac8924ba3b1c78d2baf589bd12160dc9fcd267eb1871e58d53c5888d26"
+  },
+  "statistics": {
+    "total_source_files": 1,
+    "total_source_bytes": 10,
+    "total_doc_files": 9,
+    "total_doc_bytes": 174504,
+    "documentation_ratio": 17450.4,
+    "keywords_per_file": 47.0,
+    "average_doc_size_kb": 19.39
+  },
+  "validation": {
+    "all_files_documented": true,
+    "all_folders_documented": true,
+    "all_links_valid": true,
+    "no_errors": true,
+    "no_warnings": true,
+    "security_scan_passed": true
+  }
+}
